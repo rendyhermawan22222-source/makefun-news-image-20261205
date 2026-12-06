@@ -4,27 +4,28 @@ A make.fun news-image entry: the whole day's world news on one
 1024×1024 front page, drawn entirely in code (Pillow + bundled DejaVu
 fonts, no photos, no network at render time).
 
-**41 verified stories** — every one first reported on Saturday
-5 December 2026: 3 lead cards + 10 more cards + 28 one-liners.
-**11 regions, 24 fields, 13 drawn scenes** (each illustration carries a
-fact: the tunnel fire, the mine pit, the Bitcoin plunge, the F-16 over
-the Strait, the scales of justice, the dark grid, the ballot box, the
-Doha dome, the 40°C sun, the grounded jet, the storm, the roadblock,
-the rally). UTC timeline, big-number strip, numbered world map with
-pins, DATE CHECK box for the big 4 December stories left out, and a
-"mood of the day" gauge.
+**v2 (night-press edition, current): 34 verified stories** — every one
+first reported on Saturday 5 December 2026: 3 lead cards + 10 more
+cards + 21 one-liners. **11 regions, 24 fields, 13 drawn scenes**
+(each illustration carries a fact: the scales of justice, the mine pit,
+the F1 car, the tunnel fire, the Bitcoin plunge, the F-16 over the
+Strait, the dark grid, the ballot box, the Doha dome, the 40°C sun,
+the Falcon 9, the World Cup pitch, the grounded jet). UTC timeline,
+6-figure big-number strip, numbered world map with pins + leader lines,
+DATE CHECK box naming the excluded stories with their dates, and a
+"WHY IT MATTERS" box under every lead.
 
-## Leads
+## Leads (v2 — all confirmed evening results)
 
-1. **Tunnel fire kills 26 in Fujian** — truck tyres catch fire in the
-   2.4 km Jikeng tunnel; 22 die at the scene, 4 more in hospital
-   (Xinhua / Reuters).
-2. **Separatists seize 30 hostages at Reko Diq** — BLF storms Barrick's
-   copper-gold camp in Balochistan; two Australians among the hostages,
-   950 people rescued (Reuters / AP).
-3. **Bitcoin's crash deepens to $41,666** — overnight low is the worst
-   since January 2024; $3.9bn of leveraged bets wiped out
-   (CoinGecko / CoinGlass).
+1. **Firing squad ends a 65-year wait** — Nidal Hasan, 56, executed at
+   1:17 p.m. CST at Fort Hood; first US military execution since 1961
+   (US Army / Reuters).
+2. **Reko Diq siege ends: 8 dead, 1,000+ freed** — SSG commandos end
+   the night-long siege; all 7 gunmen killed; the dead are 1 Australian,
+   2 South Africans, 5 Pakistanis, plus 1 soldier (ISPR / Reuters).
+3. **Hadjar storms to a maiden pole** — Isack Hadjar, 22, takes his
+   first F1 pole in 1:23.956, 0.117s clear of champion Antonelli
+   (formula1.com / FIA).
 
 ## Build
 
@@ -38,7 +39,10 @@ installed; `render.py` needs Pillow and the bundled `fonts/`.
 
 ## Files
 
-- `render.py` — the renderer (layout, scenes, map, all in code)
+- `render.py` — the v2 renderer (night-press palette; layout, scenes,
+  map, all in code)
+- `render_v1.py` — the v1 renderer (cream-paper edition, 41 stories),
+  kept for reference
 - `main.py` — stdlib PNG validator + copy to `/output/entry.png`
 - `entry.png` — the front page (1024×1024)
 - `fonts/` — DejaVu Sans / DejaVu Serif (regular + bold), bundled so the
